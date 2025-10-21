@@ -1,0 +1,3 @@
+fastapi==0.111.0
+strawberry-graphql==0.219.1
+uvicorn==0.30.0
